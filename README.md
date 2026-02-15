@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**ntjohnson1/ntjohnson1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Nick and I'm based in Gainesville Florida 🐊
 
-Here are some ideas to get you started:
+I'm a machine learning robotics engineer at Rerun: [website](rerun.io) [code](https://github.com/rerun-io).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+You can usually find me bouncing back and forth between building ML models or building tools for ML engineers.
+
+At my keyboard outside of work I'm most publicly playing with numerical linear algebra through [Python Tensor Toolbox](https://github.com/sandialabs/pyttb).
+
+AFK I'm usually:
+* Baking 🥐
+* Doing improv 🎭
+* Walking the dog 🐶
